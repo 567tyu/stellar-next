@@ -7,7 +7,8 @@ plugins {
     id "org.jetbrains.kotlin.android"
     id "org.jetbrains.kotlin.plugin.compose"
     id "org.jetbrains.kotlin.plugin.serialization"
-    id "dev.rikka.tools.refine"
+    // No @RefineAs anywhere in this tree, so the plugin only ran an ASM pass over every
+    // class - the slowest task in the build. Put it back the day a refined stub appears.
     id "dev.rikka.tools.autoresconfig"
     id "dev.rikka.tools.materialthemebuilder"
 }

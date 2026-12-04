@@ -65,6 +65,8 @@ public class ShizukuSettings {
 
         /** Base URL of the module community server someone deploys themselves, blank for none. */
         public static final String KEY_MODULE_SERVER = "module_server";
+        /** m3 = the Zayu/Material 3 look with a pickable seed; ksu = the mask-style green, fixed. */
+        public static final String KEY_UI_STYLE = "ui_style";
 
         /** Whether long lists show the floating button that returns them to the top. */
         public static final String KEY_SHOW_SCROLL_TO_TOP = "show_scroll_to_top";
@@ -772,6 +774,15 @@ public class ShizukuSettings {
     }
 
     /** The module community server, or an empty string while none is configured. */
+    public static String getUiStyle() {
+        String value = getPreferences().getString(Keys.KEY_UI_STYLE, "m3");
+        return value == null ? "m3" : value;
+    }
+
+    public static void setUiStyle(String style) {
+        getPreferences().edit().putString(Keys.KEY_UI_STYLE, style == null ? "m3" : style).apply();
+    }
+
     public static String getModuleServer() {
         String value = getPreferences().getString(Keys.KEY_MODULE_SERVER, "");
         return value == null ? "" : value;

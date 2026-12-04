@@ -47,6 +47,18 @@ private val BrandColor = Color(0xFF3F51B5)
 /** Zayu's fallback seed: the pink the palette is generated from before Android 12. */
 const val DEFAULT_ACCENT_COLOR = "#FF9CA8"
 
+/** The mask-style look: one green, taken from KernelSU and not changeable. */
+private val KsuSeed = Color(0xFF4CAF50)
+
+/** The mask-style corners: a little tighter than Zayu's, as theirs are. */
+private val KsuShapes = Shapes(
+    extraSmall = RoundedCornerShape(6.dp),
+    small = RoundedCornerShape(10.dp),
+    medium = RoundedCornerShape(14.dp),
+    large = RoundedCornerShape(18.dp),
+    extraLarge = RoundedCornerShape(24.dp)
+)
+
 /** KSU light palette: Catppuccin blue accent on a light grouped background with white cards. */
 private val IosLightScheme = lightColorScheme(
     // Material 3 baseline: the lavender primary the design language ships with.
@@ -210,7 +222,11 @@ fun ShizukuTheme(content: @Composable () -> Unit) {
     // On by default: the system palette is the one another app can replace, and replacing it is
     // the whole point of ColorBlendr and the apps like it - they push an overlay that rewrites
     // the system's own colour roles, and a screen that reads those roles follows.
-    val useSystemColor = prefs.getBoolean(ShizukuSettings.Keys.KEY_USE_SYSTEM_COLOR, true) &&
+    // Two looks, one switch: the Zayu/Material 3 one this app is drawn in, and the mask-style
+    // green. The second has no seed of its own to pick, which is the point of choosing it.
+    val uiStyle = remember(ThemeState.version) { ShizukuSettings.getUiStyle() }
+    val ksuStyle = uiStyle == "ksu"
+    val useSystemColor = !ksuStyle && prefs.getBoolean(ShizukuSettings.Keys.KEY_USE_SYSTEM_COLOR, true) &&
         Build.VERSION.SDK_INT >= Build.VERSION_CODES.S
     val amoled = darkTheme && prefs.getBoolean(ShizukuSettings.Keys.KEY_BLACK_NIGHT_THEME, false)
     // The switch above can either black every surface or only the page behind the cards. The
@@ -240,7 +256,17 @@ fun ShizukuTheme(content: @Composable () -> Unit) {
     // seed and throws away the secondary, the tertiary, the neutral tones and every per-shade
     // override - exactly the parts a ColorBlendr theme sets. Reading the roles themselves is
     // what makes the app match the colours the user picked rather than merely resemble them.
-    val baseScheme = if (useSystemColor) {
+    val baseScheme = if (ksuStyle) {
+        // Fixed seed, fixed contrast: the mask style is one look, not a palette to tune.
+        rememberDynamicColorScheme(
+            seedColor = KsuSeed,
+            isDark = darkTheme,
+            isAmoled = amoled && !amoledBackgroundOnly,
+            style = PaletteStyle.TonalSpot,
+            contrastLevel = Contrast.Default.value,
+            specVersion = ColorSpec.SpecVersion.SPEC_2021,
+        )
+    } else if (useSystemColor) {
         if (darkTheme) dynamicDarkColorScheme(context) else dynamicLightColorScheme(context)
     } else {
         // The brand seed, for when the system palette is not wanted: a fixed seed avoids a
@@ -286,7 +312,7 @@ fun ShizukuTheme(content: @Composable () -> Unit) {
     ) {
         MaterialTheme(
             colorScheme = colorScheme,
-            shapes = IosShapes,
+            shapes = if (ksuStyle) KsuShapes else IosShapes,
             motionScheme = MotionScheme.expressive(),
             content = content
         )

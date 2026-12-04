@@ -1472,4 +1472,17 @@
     <string name="modules_add_sent">已提交，等待审核</string>
     <string name="modules_add_failed">提交失败，请检查服务器地址</string>
     <string name="modules_add_review_note">提交后由服务器管理员审核，通过后才会出现在发现列表里。</string>
+    <string name="settings_ui_style">界面风格</string>
+    <string name="settings_ui_style_m3">Material 3</string>
+    <string name="settings_ui_style_ksu">面具风格（KSU）</string>
+    <string name="settings_ui_color">主题颜色</string>
+    <string name="accent_sakura">樱粉</string>
+    <string name="accent_blue">天空蓝</string>
+    <string name="accent_purple">葡萄紫</string>
+    <string name="accent_green">薄荷绿</string>
+    <string name="accent_orange">日出橙</string>
+    <string name="accent_red">玫瑰红</string>
+    <string name="accent_cyan">湖水青</string>
+    <string name="accent_yellow">蜜黄</string>
+    <string name="accent_custom">自定义</string>
 </resources>

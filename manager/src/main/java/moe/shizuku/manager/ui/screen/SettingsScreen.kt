@@ -65,6 +65,8 @@ import androidx.compose.material.icons.outlined.Visibility
 import androidx.compose.material.icons.outlined.VisibilityOff
 import androidx.compose.material.icons.outlined.Wifi
 import androidx.compose.material.icons.outlined.WifiTethering
+import androidx.compose.material.icons.filled.Check
+import androidx.compose.material.icons.outlined.Brush
 import moe.shizuku.manager.ui.component.AppAlertDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
@@ -93,6 +95,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -113,6 +116,7 @@ import moe.shizuku.manager.ui.Detail
 import moe.shizuku.manager.ui.televisionReturnFocus
 import moe.shizuku.manager.ui.component.ScrollToTopButton
 import moe.shizuku.manager.ui.component.SegmentedColumn
+import moe.shizuku.manager.ui.theme.DEFAULT_ACCENT_COLOR
 import moe.shizuku.manager.ui.theme.ThemeState
 import moe.shizuku.manager.ui.theme.LocalWatch
 import moe.shizuku.manager.ui.component.SegmentedListItem
@@ -240,6 +244,16 @@ fun SettingsScreen(
     var updateMode by remember { mutableStateOf(ShizukuSettings.getUpdateMode()) }
     var nightMode by remember { mutableStateOf(ShizukuSettings.getNightMode()) }
     var themeDialog by remember { mutableStateOf(false) }
+    var uiStyle by remember { mutableStateOf(ShizukuSettings.getUiStyle()) }
+    var uiStyleDialog by remember { mutableStateOf(false) }
+    var colorDialog by remember { mutableStateOf(false) }
+    var accentHex by remember {
+        mutableStateOf(
+            ShizukuSettings.getPreferences()
+                .getString(ShizukuSettings.Keys.KEY_ACCENT_COLOR, DEFAULT_ACCENT_COLOR)
+                ?: DEFAULT_ACCENT_COLOR
+        )
+    }
     var languageDialog by remember { mutableStateOf(false) }
     var language by remember { mutableStateOf(ShizukuSettings.getLanguageTag()) }
     var blackNight by remember {
@@ -1039,6 +1053,39 @@ fun SettingsScreen(
                     item {
                         SegmentedListItem(
                             centerSlots = true,
+                            leadingContent = { SettingsIcon(Icons.Outlined.Brush) },
+                            headlineContent = { Text(stringResource(R.string.settings_ui_style)) },
+                            supportingContent = {
+                                Text(
+                                    stringResource(
+                                        if (uiStyle == "ksu") R.string.settings_ui_style_ksu
+                                        else R.string.settings_ui_style_m3
+                                    )
+                                )
+                            },
+                            trailingContent = {
+                                Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = null)
+                            },
+                            onClick = { uiStyleDialog = true }
+                        )
+                    }
+                    if (uiStyle == "m3") {
+                        item {
+                            SegmentedListItem(
+                                centerSlots = true,
+                                leadingContent = { SettingsIcon(Icons.Outlined.Palette) },
+                                headlineContent = { Text(stringResource(R.string.settings_ui_color)) },
+                                supportingContent = { Text(accentColorName(accentHex)) },
+                                trailingContent = {
+                                    Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = null)
+                                },
+                                onClick = { colorDialog = true }
+                            )
+                        }
+                    }
+                    item {
+                        SegmentedListItem(
+                            centerSlots = true,
                             leadingContent = { SettingsIcon(Icons.Outlined.DarkMode) },
                             headlineContent = { Text(stringResource(R.string.settings_theme)) },
                             supportingContent = {
@@ -1458,6 +1505,74 @@ fun SettingsScreen(
         )
     }
 
+    if (uiStyleDialog) {
+        ChoiceDialog(
+            title = stringResource(R.string.settings_ui_style),
+            options = listOf(
+                "m3" to stringResource(R.string.settings_ui_style_m3),
+                "ksu" to stringResource(R.string.settings_ui_style_ksu),
+            ),
+            selected = uiStyle,
+            onDismiss = { uiStyleDialog = false },
+            onSelect = {
+                ShizukuSettings.setUiStyle(it)
+                uiStyle = it
+                ThemeState.refresh()
+                uiStyleDialog = false
+            }
+        )
+    }
+
+    if (colorDialog) {
+        AppAlertDialog(
+            onDismissRequest = { colorDialog = false },
+            title = { Text(stringResource(R.string.settings_ui_color)) },
+            text = {
+                Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    AccentPresets.forEach { preset ->
+                        Row(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clickable {
+                                    // A picked seed is wanted as it is, so the system palette that
+                                    // would replace it is switched off at the same moment.
+                                    ShizukuSettings.getPreferences().edit()
+                                        .putString(ShizukuSettings.Keys.KEY_ACCENT_COLOR, preset.hex)
+                                        .putBoolean(ShizukuSettings.Keys.KEY_USE_SYSTEM_COLOR, false)
+                                        .apply()
+                                    accentHex = preset.hex
+                                    ThemeState.refresh()
+                                    colorDialog = false
+                                }
+                                .padding(vertical = 10.dp),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Box(
+                                modifier = Modifier
+                                    .size(22.dp)
+                                    .background(Color(android.graphics.Color.parseColor(preset.hex)), CircleShape)
+                            )
+                            Spacer(modifier = Modifier.size(12.dp))
+                            Text(
+                                text = stringResource(preset.nameRes),
+                                modifier = Modifier.weight(1f),
+                                style = MaterialTheme.typography.bodyMedium
+                            )
+                            if (preset.hex.equals(accentHex, ignoreCase = true)) {
+                                Icon(Icons.Filled.Check, contentDescription = null)
+                            }
+                        }
+                    }
+                }
+            },
+            confirmButton = {
+                PillButtonQuiet(onClick = { colorDialog = false }) {
+                    Text(stringResource(android.R.string.cancel))
+                }
+            }
+        )
+    }
+
     if (themeDialog) {
         ChoiceDialog(
             title = stringResource(R.string.settings_theme),
@@ -1862,4 +1977,25 @@ private fun ChoiceDialog(
             PillButtonQuiet(onClick = onDismiss) { Text(stringResource(android.R.string.cancel)) }
         }
     )
+}
+
+/** The seeds the Material 3 look offers: one per family, picked rather than typed. */
+private data class AccentPreset(val hex: String, @StringRes val nameRes: Int)
+
+private val AccentPresets = listOf(
+    AccentPreset("#FF9CA8", R.string.accent_sakura),
+    AccentPreset("#4C8DFF", R.string.accent_blue),
+    AccentPreset("#8C6BFF", R.string.accent_purple),
+    AccentPreset("#3FB950", R.string.accent_green),
+    AccentPreset("#FF8A4C", R.string.accent_orange),
+    AccentPreset("#E5484D", R.string.accent_red),
+    AccentPreset("#22B8CF", R.string.accent_cyan),
+    AccentPreset("#E8B33D", R.string.accent_yellow),
+)
+
+/** The name of the seed in force, or a plain "custom" for one that is not in the list. */
+@Composable
+private fun accentColorName(hex: String): String {
+    val preset = AccentPresets.firstOrNull { it.hex.equals(hex, ignoreCase = true) }
+    return stringResource(preset?.nameRes ?: R.string.accent_custom)
 }

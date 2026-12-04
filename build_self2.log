@@ -1,0 +1,387 @@
+Configuration on demand is an incubating feature.
+
+> Configure project :manager
+w: ⚠️ Deprecated Gradle Property 'kotlin.incremental.useClasspathSnapshot' Used
+The `kotlin.incremental.useClasspathSnapshot` deprecated property is used in your build.
+Solutions:
+ • It is unsupported, please stop using it.
+ • History based incremental compilation approach for JVM platform is removed. Kotlin Gradle plugin is now using a more efficient approach based on ABI snapshots.
+
+
+> Task :manager:preBuild UP-TO-DATE
+> Task :stub:preBuild UP-TO-DATE
+> Task :stub:preDebugBuild UP-TO-DATE
+> Task :shell:preBuild UP-TO-DATE
+> Task :shell:preDebugBuild UP-TO-DATE
+> Task :shell:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :stub:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :stub:javaPreCompileDebug UP-TO-DATE
+> Task :shell:generateDebugBuildConfig UP-TO-DATE
+> Task :stub:checkDebugAarMetadata UP-TO-DATE
+> Task :shell:javaPreCompileDebug UP-TO-DATE
+> Task :stub:generateDebugResValues UP-TO-DATE
+> Task :stub:mapDebugSourceSetPaths UP-TO-DATE
+> Task :stub:generateDebugResources UP-TO-DATE
+> Task :stub:mergeDebugResources UP-TO-DATE
+> Task :stub:packageDebugResources UP-TO-DATE
+> Task :stub:parseDebugLocalResources UP-TO-DATE
+> Task :stub:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :stub:extractDeepLinksDebug UP-TO-DATE
+> Task :stub:processDebugMainManifest UP-TO-DATE
+> Task :stub:processDebugManifest UP-TO-DATE
+> Task :stub:processDebugManifestForPackage UP-TO-DATE
+> Task :stub:processDebugResources UP-TO-DATE
+> Task :stub:compileDebugJavaWithJavac UP-TO-DATE
+> Task :stub:mergeDebugShaders UP-TO-DATE
+> Task :stub:compileDebugShaders NO-SOURCE
+> Task :stub:generateDebugAssets UP-TO-DATE
+> Task :stub:mergeDebugAssets UP-TO-DATE
+> Task :stub:compressDebugAssets UP-TO-DATE
+> Task :stub:processDebugJavaRes NO-SOURCE
+> Task :stub:mergeDebugJavaResource UP-TO-DATE
+> Task :stub:checkDebugDuplicateClasses UP-TO-DATE
+> Task :stub:dexBuilderDebug UP-TO-DATE
+> Task :stub:desugarDebugFileDependencies UP-TO-DATE
+> Task :stub:mergeExtDexDebug UP-TO-DATE
+> Task :stub:mergeDexDebug UP-TO-DATE
+> Task :stub:mergeDebugJniLibFolders UP-TO-DATE
+> Task :stub:mergeDebugNativeLibs NO-SOURCE
+> Task :stub:stripDebugDebugSymbols NO-SOURCE
+> Task :stub:validateSigningDebug UP-TO-DATE
+> Task :stub:writeDebugAppMetadata UP-TO-DATE
+> Task :stub:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :stub:packageDebug UP-TO-DATE
+> Task :stub:createDebugApkListingFileRedirect UP-TO-DATE
+> Task :stub:assembleDebug
+> Task :aidl:preBuild UP-TO-DATE
+> Task :aidl:preDebugBuild UP-TO-DATE
+> Task :aidl:compileDebugAidl UP-TO-DATE
+> Task :aidl:generateDebugResValues UP-TO-DATE
+> Task :aidl:generateDebugResources UP-TO-DATE
+> Task :aidl:packageDebugResources UP-TO-DATE
+> Task :aidl:parseDebugLocalResources UP-TO-DATE
+> Task :aidl:generateDebugRFile UP-TO-DATE
+> Task :aidl:javaPreCompileDebug UP-TO-DATE
+> Task :aidl:compileDebugJavaWithJavac UP-TO-DATE
+> Task :aidl:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :api:preBuild UP-TO-DATE
+> Task :api:preDebugBuild UP-TO-DATE
+> Task :api:generateDebugResValues UP-TO-DATE
+> Task :api:generateDebugResources UP-TO-DATE
+> Task :api:packageDebugResources UP-TO-DATE
+> Task :api:parseDebugLocalResources UP-TO-DATE
+> Task :api:generateDebugRFile UP-TO-DATE
+> Task :api:javaPreCompileDebug UP-TO-DATE
+> Task :shared:preBuild UP-TO-DATE
+> Task :shared:preDebugBuild UP-TO-DATE
+> Task :shell:checkDebugAarMetadata UP-TO-DATE
+> Task :shell:generateDebugResValues UP-TO-DATE
+> Task :shared:generateDebugResValues UP-TO-DATE
+> Task :shell:mapDebugSourceSetPaths UP-TO-DATE
+> Task :shell:generateDebugResources UP-TO-DATE
+> Task :shared:generateDebugResources UP-TO-DATE
+> Task :shared:javaPreCompileDebug UP-TO-DATE
+> Task :manager:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :common:preBuild UP-TO-DATE
+> Task :common:preDebugBuild UP-TO-DATE
+> Task :common:generateDebugResValues UP-TO-DATE
+> Task :common:generateDebugResources UP-TO-DATE
+> Task :manager:generateDebugAutoResConfigLocaleConfigRes
+> Task :manager:generateDebugMaterialThemeBuilderRes
+> Task :provider:preBuild UP-TO-DATE
+> Task :provider:preDebugBuild UP-TO-DATE
+> Task :provider:generateDebugResValues UP-TO-DATE
+> Task :provider:generateDebugResources UP-TO-DATE
+> Task :rish:preBuild UP-TO-DATE
+> Task :rish:preDebugBuild UP-TO-DATE
+> Task :rish:generateDebugResValues UP-TO-DATE
+> Task :rish:generateDebugResources UP-TO-DATE
+> Task :server:preBuild UP-TO-DATE
+> Task :server:preDebugBuild UP-TO-DATE
+> Task :server:generateDebugResValues UP-TO-DATE
+> Task :server:generateDebugResources UP-TO-DATE
+> Task :server-shared:preBuild UP-TO-DATE
+> Task :server-shared:preDebugBuild UP-TO-DATE
+> Task :server-shared:generateDebugResValues UP-TO-DATE
+> Task :server-shared:generateDebugResources UP-TO-DATE
+> Task :starter:preBuild UP-TO-DATE
+> Task :starter:preDebugBuild UP-TO-DATE
+> Task :starter:generateDebugResValues UP-TO-DATE
+> Task :starter:generateDebugResources UP-TO-DATE
+> Task :manager:generateDebugAutoResConfigSource
+> Task :manager:generateDebugMaterialThemeBuilderSource
+> Task :aidl:writeDebugAarMetadata UP-TO-DATE
+> Task :api:writeDebugAarMetadata UP-TO-DATE
+> Task :common:writeDebugAarMetadata UP-TO-DATE
+> Task :shell:mergeDebugResources UP-TO-DATE
+> Task :provider:writeDebugAarMetadata UP-TO-DATE
+> Task :rish:writeDebugAarMetadata UP-TO-DATE
+> Task :server:writeDebugAarMetadata UP-TO-DATE
+> Task :server-shared:writeDebugAarMetadata UP-TO-DATE
+> Task :shell:packageDebugResources UP-TO-DATE
+> Task :shared:writeDebugAarMetadata UP-TO-DATE
+> Task :shell:parseDebugLocalResources UP-TO-DATE
+> Task :shell:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :shell:extractDeepLinksDebug UP-TO-DATE
+> Task :shared:packageDebugResources UP-TO-DATE
+> Task :shared:parseDebugLocalResources UP-TO-DATE
+> Task :shell:processDebugMainManifest UP-TO-DATE
+> Task :shell:processDebugManifest UP-TO-DATE
+> Task :shared:generateDebugRFile UP-TO-DATE
+> Task :shell:processDebugManifestForPackage UP-TO-DATE
+> Task :shared:compileDebugJavaWithJavac UP-TO-DATE
+> Task :shared:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :api:compileDebugJavaWithJavac UP-TO-DATE
+> Task :api:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :starter:writeDebugAarMetadata UP-TO-DATE
+> Task :aidl:extractDeepLinksDebug UP-TO-DATE
+> Task :aidl:processDebugManifest UP-TO-DATE
+> Task :api:extractDeepLinksDebug UP-TO-DATE
+> Task :api:processDebugManifest UP-TO-DATE
+> Task :shell:processDebugResources UP-TO-DATE
+> Task :common:extractDeepLinksDebug UP-TO-DATE
+> Task :shell:compileDebugJavaWithJavac UP-TO-DATE
+> Task :shell:mergeDebugShaders UP-TO-DATE
+> Task :common:packageDebugResources UP-TO-DATE
+> Task :shell:compileDebugShaders NO-SOURCE
+> Task :shell:generateDebugAssets UP-TO-DATE
+> Task :common:parseDebugLocalResources UP-TO-DATE
+> Task :shell:mergeDebugAssets UP-TO-DATE
+> Task :common:generateDebugRFile UP-TO-DATE
+> Task :shell:compressDebugAssets UP-TO-DATE
+> Task :shell:processDebugJavaRes NO-SOURCE
+> Task :provider:packageDebugResources UP-TO-DATE
+> Task :rish:packageDebugResources UP-TO-DATE
+> Task :server:packageDebugResources UP-TO-DATE
+> Task :shell:mergeDebugJavaResource UP-TO-DATE
+> Task :server-shared:packageDebugResources UP-TO-DATE
+> Task :starter:packageDebugResources UP-TO-DATE
+> Task :provider:parseDebugLocalResources UP-TO-DATE
+> Task :provider:generateDebugRFile UP-TO-DATE
+> Task :rish:parseDebugLocalResources UP-TO-DATE
+> Task :rish:generateDebugRFile UP-TO-DATE
+> Task :server:parseDebugLocalResources UP-TO-DATE
+> Task :server:generateDebugRFile UP-TO-DATE
+> Task :server-shared:parseDebugLocalResources UP-TO-DATE
+> Task :server-shared:generateDebugRFile UP-TO-DATE
+> Task :shell:checkDebugDuplicateClasses UP-TO-DATE
+> Task :starter:parseDebugLocalResources UP-TO-DATE
+> Task :starter:generateDebugRFile UP-TO-DATE
+> Task :aidl:compileDebugLibraryResources UP-TO-DATE
+> Task :shell:transformDebugClassesWithAsm UP-TO-DATE
+> Task :api:compileDebugLibraryResources UP-TO-DATE
+> Task :common:compileDebugLibraryResources UP-TO-DATE
+> Task :common:processDebugManifest UP-TO-DATE
+> Task :provider:extractDeepLinksDebug UP-TO-DATE
+> Task :shell:dexBuilderDebug UP-TO-DATE
+> Task :provider:processDebugManifest UP-TO-DATE
+> Task :rish:extractDeepLinksDebug UP-TO-DATE
+> Task :shell:desugarDebugFileDependencies UP-TO-DATE
+> Task :rish:processDebugManifest UP-TO-DATE
+> Task :server:extractDeepLinksDebug UP-TO-DATE
+> Task :server:processDebugManifest UP-TO-DATE
+> Task :server-shared:extractDeepLinksDebug UP-TO-DATE
+> Task :server-shared:processDebugManifest UP-TO-DATE
+> Task :shared:extractDeepLinksDebug UP-TO-DATE
+> Task :shared:processDebugManifest UP-TO-DATE
+> Task :starter:extractDeepLinksDebug UP-TO-DATE
+> Task :starter:processDebugManifest UP-TO-DATE
+> Task :provider:compileDebugLibraryResources UP-TO-DATE
+> Task :rish:compileDebugLibraryResources UP-TO-DATE
+> Task :server:compileDebugLibraryResources UP-TO-DATE
+> Task :server-shared:compileDebugLibraryResources UP-TO-DATE
+> Task :shared:compileDebugLibraryResources UP-TO-DATE
+> Task :starter:compileDebugLibraryResources UP-TO-DATE
+> Task :provider:javaPreCompileDebug UP-TO-DATE
+> Task :provider:compileDebugJavaWithJavac UP-TO-DATE
+> Task :provider:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :rish:javaPreCompileDebug UP-TO-DATE
+> Task :rish:compileDebugJavaWithJavac UP-TO-DATE
+> Task :rish:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :aidl:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :api:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :common:javaPreCompileDebug UP-TO-DATE
+> Task :common:compileDebugJavaWithJavac UP-TO-DATE
+> Task :common:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :common:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :rish:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :server:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :server:generateDebugBuildConfig UP-TO-DATE
+> Task :server-shared:javaPreCompileDebug UP-TO-DATE
+> Task :shell:mergeExtDexDebug UP-TO-DATE
+> Task :shell:mergeDexDebug UP-TO-DATE
+> Task :shell:mergeDebugJniLibFolders UP-TO-DATE
+> Task :shell:mergeDebugNativeLibs NO-SOURCE
+> Task :shell:stripDebugDebugSymbols NO-SOURCE
+> Task :shell:validateSigningDebug UP-TO-DATE
+> Task :shell:writeDebugAppMetadata UP-TO-DATE
+> Task :shell:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :shell:packageDebug UP-TO-DATE
+> Task :server-shared:compileDebugJavaWithJavac UP-TO-DATE
+> Task :shell:createDebugApkListingFileRedirect UP-TO-DATE
+> Task :shared:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :server-shared:transformDebugClassesWithAsm UP-TO-DATE
+> Task :server-shared:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :server-shared:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :starter:generateDebugBuildConfig UP-TO-DATE
+> Task :starter:javaPreCompileDebug UP-TO-DATE
+> Task :starter:compileDebugJavaWithJavac UP-TO-DATE
+> Task :shell:assembleDebug
+> Task :manager:preDebugBuild
+> Task :manager:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :starter:transformDebugClassesWithAsm UP-TO-DATE
+> Task :starter:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :server:compileDebugKotlin UP-TO-DATE
+> Task :server:javaPreCompileDebug UP-TO-DATE
+> Task :server:compileDebugJavaWithJavac UP-TO-DATE
+> Task :starter:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :server:transformDebugClassesWithAsm UP-TO-DATE
+> Task :server:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :aidl:mergeDebugShaders UP-TO-DATE
+> Task :aidl:compileDebugShaders NO-SOURCE
+> Task :aidl:generateDebugAssets UP-TO-DATE
+> Task :aidl:mergeDebugAssets UP-TO-DATE
+> Task :api:mergeDebugShaders UP-TO-DATE
+> Task :api:compileDebugShaders NO-SOURCE
+> Task :api:generateDebugAssets UP-TO-DATE
+> Task :api:mergeDebugAssets UP-TO-DATE
+> Task :common:mergeDebugShaders UP-TO-DATE
+> Task :common:compileDebugShaders NO-SOURCE
+> Task :common:generateDebugAssets UP-TO-DATE
+> Task :common:mergeDebugAssets UP-TO-DATE
+> Task :provider:mergeDebugShaders UP-TO-DATE
+> Task :provider:compileDebugShaders NO-SOURCE
+> Task :provider:generateDebugAssets UP-TO-DATE
+> Task :provider:mergeDebugAssets UP-TO-DATE
+> Task :rish:mergeDebugShaders UP-TO-DATE
+> Task :rish:compileDebugShaders NO-SOURCE
+> Task :rish:generateDebugAssets UP-TO-DATE
+> Task :rish:mergeDebugAssets UP-TO-DATE
+> Task :server:mergeDebugShaders UP-TO-DATE
+> Task :server:compileDebugShaders NO-SOURCE
+> Task :server:generateDebugAssets UP-TO-DATE
+> Task :server:mergeDebugAssets UP-TO-DATE
+> Task :server-shared:mergeDebugShaders UP-TO-DATE
+> Task :server-shared:compileDebugShaders NO-SOURCE
+> Task :server-shared:generateDebugAssets UP-TO-DATE
+> Task :server-shared:mergeDebugAssets UP-TO-DATE
+> Task :shared:mergeDebugShaders UP-TO-DATE
+> Task :shared:compileDebugShaders NO-SOURCE
+> Task :shared:generateDebugAssets UP-TO-DATE
+> Task :shared:mergeDebugAssets UP-TO-DATE
+> Task :starter:mergeDebugShaders UP-TO-DATE
+> Task :starter:compileDebugShaders NO-SOURCE
+> Task :starter:generateDebugAssets UP-TO-DATE
+> Task :starter:mergeDebugAssets UP-TO-DATE
+> Task :server:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :provider:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :aidl:processDebugJavaRes NO-SOURCE
+> Task :api:processDebugJavaRes NO-SOURCE
+> Task :common:processDebugJavaRes NO-SOURCE
+> Task :provider:processDebugJavaRes NO-SOURCE
+> Task :rish:processDebugJavaRes NO-SOURCE
+> Task :server:processDebugJavaRes UP-TO-DATE
+> Task :server-shared:processDebugJavaRes NO-SOURCE
+> Task :shared:processDebugJavaRes NO-SOURCE
+> Task :starter:processDebugJavaRes NO-SOURCE
+> Task :server:bundleLibRuntimeToDirDebug
+> Task :starter:bundleLibRuntimeToDirDebug
+> Task :manager:compileDebugAidl UP-TO-DATE
+> Task :server-shared:bundleLibRuntimeToDirDebug
+> Task :manager:dataBindingMergeDependencyArtifactsDebug UP-TO-DATE
+> Task :manager:generateDebugResValues UP-TO-DATE
+> Task :rish:bundleLibRuntimeToDirDebug
+> Task :provider:bundleLibRuntimeToDirDebug
+> Task :manager:generateDebugResources UP-TO-DATE
+> Task :api:bundleLibRuntimeToDirDebug
+> Task :manager:mergeDebugResources UP-TO-DATE
+> Task :shared:bundleLibRuntimeToDirDebug
+> Task :manager:packageDebugResources UP-TO-DATE
+> Task :manager:parseDebugLocalResources UP-TO-DATE
+> Task :aidl:bundleLibRuntimeToDirDebug
+> Task :manager:dataBindingGenBaseClassesDebug UP-TO-DATE
+> Task :manager:generateDebugBuildConfig UP-TO-DATE
+> Task :manager:checkDebugAarMetadata UP-TO-DATE
+> Task :manager:mapDebugSourceSetPaths UP-TO-DATE
+> Task :manager:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :manager:extractDeepLinksDebug UP-TO-DATE
+> Task :manager:processDebugMainManifest UP-TO-DATE
+> Task :manager:processDebugManifest UP-TO-DATE
+> Task :manager:processDebugManifestForPackage UP-TO-DATE
+> Task :common:bundleLibRuntimeToDirDebug
+> Task :aidl:mergeDebugJniLibFolders UP-TO-DATE
+> Task :aidl:mergeDebugNativeLibs NO-SOURCE
+> Task :aidl:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :api:mergeDebugJniLibFolders UP-TO-DATE
+> Task :api:mergeDebugNativeLibs NO-SOURCE
+> Task :api:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :common:mergeDebugJniLibFolders UP-TO-DATE
+> Task :common:mergeDebugNativeLibs NO-SOURCE
+> Task :common:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :provider:mergeDebugJniLibFolders UP-TO-DATE
+> Task :provider:mergeDebugNativeLibs NO-SOURCE
+> Task :provider:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :rish:configureCMakeDebug[arm64-v8a]
+> Task :manager:processDebugResources UP-TO-DATE
+> Task :rish:buildCMakeDebug[arm64-v8a]
+> Task :rish:configureCMakeDebug[armeabi-v7a]
+> Task :rish:buildCMakeDebug[armeabi-v7a]
+> Task :rish:configureCMakeDebug[x86]
+> Task :rish:buildCMakeDebug[x86]
+> Task :rish:configureCMakeDebug[x86_64]
+> Task :rish:buildCMakeDebug[x86_64]
+> Task :rish:mergeDebugJniLibFolders UP-TO-DATE
+> Task :rish:mergeDebugNativeLibs UP-TO-DATE
+> Task :rish:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :server:mergeDebugJniLibFolders UP-TO-DATE
+> Task :server:mergeDebugNativeLibs NO-SOURCE
+> Task :server:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :server-shared:mergeDebugJniLibFolders UP-TO-DATE
+> Task :server-shared:mergeDebugNativeLibs NO-SOURCE
+> Task :server-shared:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :shared:mergeDebugJniLibFolders UP-TO-DATE
+> Task :shared:mergeDebugNativeLibs NO-SOURCE
+> Task :shared:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :starter:mergeDebugJniLibFolders UP-TO-DATE
+> Task :starter:mergeDebugNativeLibs NO-SOURCE
+> Task :starter:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :manager:compileDebugKotlin UP-TO-DATE
+> Task :manager:javaPreCompileDebug UP-TO-DATE
+> Task :manager:compileDebugJavaWithJavac UP-TO-DATE
+> Task :manager:mergeDebugShaders UP-TO-DATE
+> Task :manager:compileDebugShaders NO-SOURCE
+> Task :manager:generateDebugAssets UP-TO-DATE
+> Task :manager:mergeDebugAssets UP-TO-DATE
+> Task :manager:compressDebugAssets UP-TO-DATE
+> Task :manager:desugarDebugFileDependencies UP-TO-DATE
+> Task :manager:dexBuilderDebug
+> Task :manager:mergeDebugGlobalSynthetics UP-TO-DATE
+> Task :manager:processDebugJavaRes UP-TO-DATE
+> Task :manager:mergeDebugJavaResource UP-TO-DATE
+> Task :manager:checkDebugDuplicateClasses UP-TO-DATE
+> Task :manager:mergeExtDexDebug FROM-CACHE
+> Task :manager:mergeLibDexDebug FROM-CACHE
+> Task :manager:configureCMakeDebug[arm64-v8a]
+> Task :manager:buildCMakeDebug[arm64-v8a]
+> Task :manager:configureCMakeDebug[armeabi-v7a]
+> Task :manager:buildCMakeDebug[armeabi-v7a]
+> Task :manager:configureCMakeDebug[x86]
+> Task :manager:buildCMakeDebug[x86]
+> Task :manager:configureCMakeDebug[x86_64]
+> Task :manager:buildCMakeDebug[x86_64]
+> Task :manager:mergeDebugJniLibFolders UP-TO-DATE
+> Task :manager:mergeDebugNativeLibs UP-TO-DATE
+> Task :manager:stripDebugDebugSymbols UP-TO-DATE
+> Task :manager:validateSigningDebug UP-TO-DATE
+> Task :manager:writeDebugAppMetadata UP-TO-DATE
+> Task :manager:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :manager:mergeProjectDexDebug
+> Task :manager:packageDebug
+> Task :manager:createDebugApkListingFileRedirect
+> Task :manager:assembleDebug
+
+[Incubating] Problems report is available at: file:///home/user/stellar-next/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 2m 4s
+296 actionable tasks: 36 executed, 2 from cache, 258 up-to-date
+BUILD_EXIT=0

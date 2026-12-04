@@ -1571,7 +1571,7 @@
 <string name="install_source_aosp_package_installer">AOSP Package Installer</string>
 
     <string name="settings_repository">Source repository</string>
-    <string name="settings_repository_url" translatable="false">https://github.com/567tyu/stellar-next</string>
+    <string name="settings_repository_url" translatable="false">https://github.com/567tyu/stellar</string>
     <string name="modules_add">Add module</string>
     <string name="modules_add_title">Add a module to the community</string>
     <string name="modules_add_server">Community server address</string>
@@ -1582,4 +1582,17 @@
     <string name="modules_add_sent">Submitted, waiting for review</string>
     <string name="modules_add_failed">Could not send: check the address</string>
     <string name="modules_add_review_note">An administrator reviews it on the server; it shows up here once approved.</string>
+    <string name="settings_ui_style">Interface style</string>
+    <string name="settings_ui_style_m3">Material 3</string>
+    <string name="settings_ui_style_ksu">Mask style</string>
+    <string name="settings_ui_color">Theme color</string>
+    <string name="accent_sakura">Sakura pink</string>
+    <string name="accent_blue">Sky blue</string>
+    <string name="accent_purple">Grape purple</string>
+    <string name="accent_green">Mint green</string>
+    <string name="accent_orange">Sunrise orange</string>
+    <string name="accent_red">Rose red</string>
+    <string name="accent_cyan">Lake cyan</string>
+    <string name="accent_yellow">Honey yellow</string>
+    <string name="accent_custom">Custom</string>
 </resources>

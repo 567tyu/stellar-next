@@ -1,2 +1,598 @@
 To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.14/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
 Daemon will be stopped at the end of the build 
+> Task :manager:preBuild UP-TO-DATE
+> Task :shell:preBuild UP-TO-DATE
+> Task :shell:preDebugBuild UP-TO-DATE
+> Task :shell:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :shell:generateDebugBuildConfig
+> Task :shell:javaPreCompileDebug
+> Task :shell:generateDebugResValues
+> Task :shell:checkDebugAarMetadata
+> Task :shell:mapDebugSourceSetPaths
+> Task :shell:generateDebugResources
+> Task :shell:createDebugCompatibleScreenManifests
+> Task :shell:extractDeepLinksDebug
+> Task :shell:mergeDebugResources
+> Task :shell:processDebugMainManifest
+> Task :shell:packageDebugResources
+> Task :shell:parseDebugLocalResources
+> Task :shell:processDebugManifest
+> Task :shell:mergeDebugShaders
+> Task :shell:processDebugManifestForPackage
+> Task :shell:compileDebugShaders NO-SOURCE
+> Task :shell:generateDebugAssets UP-TO-DATE
+> Task :shell:mergeDebugAssets
+> Task :shell:compressDebugAssets
+> Task :shell:processDebugJavaRes NO-SOURCE
+> Task :shell:processDebugResources
+> Task :shell:mergeDebugJavaResource
+
+> Task :shell:compileDebugJavaWithJavac
+Note: /home/user/stellar-next/shell/src/main/java/rikka/shizuku/shell/ShizukuShellLoader.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :shell:checkDebugDuplicateClasses
+> Task :shell:desugarDebugFileDependencies
+> Task :shell:transformDebugClassesWithAsm
+> Task :shell:dexBuilderDebug
+> Task :shell:mergeDebugJniLibFolders
+> Task :shell:mergeDebugNativeLibs NO-SOURCE
+> Task :shell:stripDebugDebugSymbols NO-SOURCE
+> Task :shell:validateSigningDebug
+> Task :shell:writeDebugAppMetadata
+> Task :shell:writeDebugSigningConfigVersions
+> Task :stub:preBuild UP-TO-DATE
+> Task :stub:preDebugBuild UP-TO-DATE
+> Task :stub:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :shell:mergeExtDexDebug
+> Task :stub:javaPreCompileDebug
+> Task :stub:checkDebugAarMetadata
+> Task :stub:generateDebugResValues
+> Task :shell:mergeDexDebug
+> Task :stub:mapDebugSourceSetPaths
+> Task :stub:generateDebugResources
+> Task :stub:mergeDebugResources
+> Task :stub:packageDebugResources
+> Task :stub:parseDebugLocalResources
+> Task :stub:createDebugCompatibleScreenManifests
+> Task :stub:extractDeepLinksDebug
+> Task :stub:processDebugMainManifest
+> Task :stub:processDebugManifest
+> Task :shell:packageDebug
+> Task :shell:createDebugApkListingFileRedirect
+> Task :shell:assembleDebug
+> Task :stub:processDebugManifestForPackage
+> Task :stub:mergeDebugShaders
+> Task :stub:compileDebugShaders NO-SOURCE
+> Task :stub:generateDebugAssets UP-TO-DATE
+> Task :stub:mergeDebugAssets
+> Task :stub:compressDebugAssets
+> Task :stub:processDebugJavaRes NO-SOURCE
+> Task :stub:mergeDebugJavaResource
+> Task :stub:checkDebugDuplicateClasses
+> Task :stub:processDebugResources
+> Task :stub:desugarDebugFileDependencies
+> Task :stub:compileDebugJavaWithJavac
+> Task :stub:dexBuilderDebug
+> Task :stub:mergeExtDexDebug
+> Task :stub:mergeDebugJniLibFolders
+> Task :stub:mergeDebugNativeLibs NO-SOURCE
+> Task :stub:stripDebugDebugSymbols NO-SOURCE
+> Task :stub:validateSigningDebug
+> Task :stub:mergeDexDebug
+> Task :stub:writeDebugAppMetadata
+> Task :stub:writeDebugSigningConfigVersions
+> Task :aidl:preBuild UP-TO-DATE
+> Task :aidl:preDebugBuild UP-TO-DATE
+> Task :stub:packageDebug
+> Task :stub:createDebugApkListingFileRedirect
+> Task :stub:assembleDebug
+> Task :manager:preDebugBuild
+> Task :manager:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :aidl:generateDebugResValues
+> Task :aidl:generateDebugResources
+> Task :aidl:packageDebugResources
+> Task :aidl:parseDebugLocalResources
+> Task :aidl:generateDebugRFile
+> Task :aidl:javaPreCompileDebug
+> Task :api:preBuild UP-TO-DATE
+> Task :api:preDebugBuild UP-TO-DATE
+> Task :api:generateDebugResValues
+> Task :api:generateDebugResources
+> Task :api:packageDebugResources
+> Task :aidl:compileDebugAidl
+> Task :api:parseDebugLocalResources
+> Task :aidl:compileDebugJavaWithJavac
+> Task :aidl:bundleLibCompileToJarDebug
+> Task :api:generateDebugRFile
+> Task :shared:preBuild UP-TO-DATE
+> Task :shared:preDebugBuild UP-TO-DATE
+> Task :api:javaPreCompileDebug
+> Task :shared:generateDebugResValues
+> Task :shared:generateDebugResources
+> Task :shared:packageDebugResources
+> Task :shared:parseDebugLocalResources
+> Task :shared:javaPreCompileDebug
+> Task :shared:generateDebugRFile
+> Task :manager:compileDebugAidl
+> Task :shared:compileDebugJavaWithJavac
+> Task :manager:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :common:preBuild UP-TO-DATE
+> Task :common:preDebugBuild UP-TO-DATE
+> Task :shared:bundleLibCompileToJarDebug
+> Task :common:generateDebugResValues
+
+> Task :api:compileDebugJavaWithJavac
+/home/user/stellar-next/api/api/src/main/java/rikka/shizuku/Shizuku.java:497: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+    private static ShizukuRemoteProcess newProcess(@NonNull String[] cmd, @Nullable String[] env, @Nullable String dir) {
+                                        ^
+1 warning
+
+> Task :api:bundleLibCompileToJarDebug
+> Task :common:generateDebugResources
+> Task :common:packageDebugResources
+> Task :common:parseDebugLocalResources
+> Task :manager:dataBindingMergeDependencyArtifactsDebug
+> Task :manager:generateDebugAutoResConfigLocaleConfigRes
+> Task :common:generateDebugRFile
+> Task :manager:generateDebugMaterialThemeBuilderRes
+> Task :manager:generateDebugResValues
+> Task :manager:generateDebugResources
+> Task :provider:preBuild UP-TO-DATE
+> Task :provider:preDebugBuild UP-TO-DATE
+> Task :provider:generateDebugResValues
+> Task :provider:generateDebugResources
+> Task :provider:packageDebugResources
+> Task :rish:preBuild UP-TO-DATE
+> Task :rish:preDebugBuild UP-TO-DATE
+> Task :rish:generateDebugResValues
+> Task :rish:generateDebugResources
+> Task :rish:packageDebugResources
+> Task :server:preBuild UP-TO-DATE
+> Task :server:preDebugBuild UP-TO-DATE
+> Task :server:generateDebugResValues
+> Task :server:generateDebugResources
+> Task :server:packageDebugResources
+> Task :server-shared:preBuild UP-TO-DATE
+> Task :server-shared:preDebugBuild UP-TO-DATE
+> Task :server-shared:generateDebugResValues
+> Task :server-shared:generateDebugResources
+> Task :server-shared:packageDebugResources
+> Task :starter:preBuild UP-TO-DATE
+> Task :starter:preDebugBuild UP-TO-DATE
+> Task :starter:generateDebugResValues
+> Task :starter:generateDebugResources
+> Task :starter:packageDebugResources
+> Task :provider:parseDebugLocalResources
+> Task :provider:generateDebugRFile
+> Task :rish:parseDebugLocalResources
+> Task :rish:generateDebugRFile
+> Task :server:parseDebugLocalResources
+> Task :server:generateDebugRFile
+> Task :server-shared:parseDebugLocalResources
+> Task :server-shared:generateDebugRFile
+> Task :starter:parseDebugLocalResources
+> Task :starter:generateDebugRFile
+> Task :manager:generateDebugAutoResConfigSource
+> Task :manager:generateDebugBuildConfig
+> Task :manager:generateDebugMaterialThemeBuilderSource
+> Task :aidl:writeDebugAarMetadata
+> Task :api:writeDebugAarMetadata
+> Task :common:writeDebugAarMetadata
+> Task :provider:writeDebugAarMetadata
+> Task :rish:writeDebugAarMetadata
+> Task :server:writeDebugAarMetadata
+> Task :server-shared:writeDebugAarMetadata
+> Task :shared:writeDebugAarMetadata
+> Task :starter:writeDebugAarMetadata
+> Task :manager:mergeDebugResources
+> Task :manager:checkDebugAarMetadata
+> Task :manager:packageDebugResources
+> Task :aidl:compileDebugLibraryResources
+> Task :api:compileDebugLibraryResources
+> Task :common:compileDebugLibraryResources
+> Task :manager:mapDebugSourceSetPaths
+> Task :manager:parseDebugLocalResources
+> Task :manager:createDebugCompatibleScreenManifests
+> Task :manager:dataBindingGenBaseClassesDebug
+> Task :aidl:extractDeepLinksDebug
+> Task :api:extractDeepLinksDebug
+> Task :aidl:processDebugManifest
+> Task :common:extractDeepLinksDebug
+> Task :api:processDebugManifest
+> Task :manager:extractDeepLinksDebug
+> Task :common:processDebugManifest
+> Task :provider:extractDeepLinksDebug
+> Task :rish:extractDeepLinksDebug
+> Task :provider:processDebugManifest
+> Task :server:extractDeepLinksDebug
+> Task :rish:processDebugManifest
+> Task :server-shared:extractDeepLinksDebug
+> Task :server:processDebugManifest
+> Task :shared:extractDeepLinksDebug
+> Task :server-shared:processDebugManifest
+> Task :starter:extractDeepLinksDebug
+> Task :shared:processDebugManifest
+> Task :provider:compileDebugLibraryResources
+> Task :starter:processDebugManifest
+> Task :rish:compileDebugLibraryResources
+> Task :manager:processDebugMainManifest
+> Task :manager:processDebugManifest
+> Task :server:compileDebugLibraryResources
+> Task :manager:processDebugManifestForPackage
+> Task :server-shared:compileDebugLibraryResources
+> Task :provider:javaPreCompileDebug
+> Task :shared:compileDebugLibraryResources
+
+> Task :provider:compileDebugJavaWithJavac
+Note: /home/user/stellar-next/api/provider/src/main/java/rikka/shizuku/ShizukuProvider.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :starter:compileDebugLibraryResources
+> Task :provider:bundleLibCompileToJarDebug
+> Task :rish:javaPreCompileDebug
+> Task :rish:compileDebugJavaWithJavac
+> Task :rish:bundleLibCompileToJarDebug
+> Task :aidl:bundleLibRuntimeToJarDebug
+> Task :api:bundleLibRuntimeToJarDebug
+> Task :common:javaPreCompileDebug
+> Task :common:compileDebugJavaWithJavac
+> Task :common:bundleLibCompileToJarDebug
+> Task :common:bundleLibRuntimeToJarDebug
+> Task :rish:bundleLibRuntimeToJarDebug
+> Task :server:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :server:generateDebugBuildConfig
+> Task :server-shared:javaPreCompileDebug
+
+> Task :server-shared:compileDebugJavaWithJavac
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :shared:bundleLibRuntimeToJarDebug
+> Task :server-shared:transformDebugClassesWithAsm
+> Task :server-shared:bundleLibCompileToJarDebug
+> Task :server-shared:bundleLibRuntimeToJarDebug
+> Task :starter:generateDebugBuildConfig
+> Task :starter:javaPreCompileDebug
+> Task :manager:processDebugResources
+
+> Task :starter:compileDebugJavaWithJavac
+Note: /home/user/stellar-next/starter/src/main/java/moe/shizuku/starter/ServiceStarter.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :starter:transformDebugClassesWithAsm
+> Task :starter:bundleLibCompileToJarDebug
+> Task :server:javaPreCompileDebug
+> Task :starter:bundleLibRuntimeToJarDebug
+> Task :manager:javaPreCompileDebug
+> Task :aidl:mergeDebugShaders
+> Task :aidl:compileDebugShaders NO-SOURCE
+> Task :aidl:generateDebugAssets UP-TO-DATE
+> Task :aidl:mergeDebugAssets
+> Task :api:mergeDebugShaders
+> Task :api:compileDebugShaders NO-SOURCE
+> Task :api:generateDebugAssets UP-TO-DATE
+> Task :api:mergeDebugAssets
+> Task :common:mergeDebugShaders
+> Task :common:compileDebugShaders NO-SOURCE
+> Task :common:generateDebugAssets UP-TO-DATE
+> Task :common:mergeDebugAssets
+> Task :manager:mergeDebugShaders
+> Task :manager:compileDebugShaders NO-SOURCE
+> Task :manager:generateDebugAssets UP-TO-DATE
+> Task :provider:mergeDebugShaders
+> Task :provider:compileDebugShaders NO-SOURCE
+> Task :provider:generateDebugAssets UP-TO-DATE
+> Task :provider:mergeDebugAssets
+> Task :rish:mergeDebugShaders
+> Task :rish:compileDebugShaders NO-SOURCE
+> Task :rish:generateDebugAssets UP-TO-DATE
+> Task :rish:mergeDebugAssets
+> Task :server:mergeDebugShaders
+> Task :server:compileDebugShaders NO-SOURCE
+> Task :server:generateDebugAssets UP-TO-DATE
+> Task :server:mergeDebugAssets
+> Task :server-shared:mergeDebugShaders
+> Task :server-shared:compileDebugShaders NO-SOURCE
+> Task :server-shared:generateDebugAssets UP-TO-DATE
+> Task :server-shared:mergeDebugAssets
+> Task :shared:mergeDebugShaders
+> Task :shared:compileDebugShaders NO-SOURCE
+> Task :shared:generateDebugAssets UP-TO-DATE
+> Task :shared:mergeDebugAssets
+> Task :starter:mergeDebugShaders
+> Task :starter:compileDebugShaders NO-SOURCE
+> Task :starter:generateDebugAssets UP-TO-DATE
+> Task :starter:mergeDebugAssets
+> Task :manager:mergeDebugAssets
+> Task :manager:compressDebugAssets
+> Task :provider:bundleLibRuntimeToJarDebug
+> Task :manager:desugarDebugFileDependencies
+> Task :aidl:processDebugJavaRes NO-SOURCE
+> Task :api:processDebugJavaRes NO-SOURCE
+> Task :common:processDebugJavaRes NO-SOURCE
+> Task :provider:processDebugJavaRes NO-SOURCE
+> Task :rish:processDebugJavaRes NO-SOURCE
+> Task :server-shared:processDebugJavaRes NO-SOURCE
+> Task :shared:processDebugJavaRes NO-SOURCE
+> Task :starter:processDebugJavaRes NO-SOURCE
+> Task :manager:checkDebugDuplicateClasses
+
+> Task :server:compileDebugKotlin
+w: file:///home/user/stellar-next/server/src/main/java/rikka/shizuku/server/ApkChangedObservers.kt:70:54 'constructor(p0: String!, p1: Int): FileObserver' is deprecated. Deprecated in Java.
+
+> Task :server:compileDebugJavaWithJavac
+Note: /home/user/stellar-next/server/src/main/java/rikka/shizuku/server/ShizukuService.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :server:transformDebugClassesWithAsm
+> Task :manager:mergeExtDexDebug
+> Task :server:bundleLibCompileToJarDebug
+> Task :server:bundleLibRuntimeToJarDebug
+> Task :server:processDebugJavaRes
+> Task :manager:mergeLibDexDebug
+> Task :aidl:mergeDebugJniLibFolders
+> Task :aidl:mergeDebugNativeLibs NO-SOURCE
+> Task :aidl:copyDebugJniLibsProjectOnly
+> Task :api:mergeDebugJniLibFolders
+> Task :api:mergeDebugNativeLibs NO-SOURCE
+> Task :api:copyDebugJniLibsProjectOnly
+> Task :common:mergeDebugJniLibFolders
+> Task :common:mergeDebugNativeLibs NO-SOURCE
+> Task :common:copyDebugJniLibsProjectOnly
+
+> Task :manager:configureCMakeDebug[arm64-v8a]
+C/C++: Builing Debug...
+
+> Task :manager:buildCMakeDebug[arm64-v8a]
+> Task :manager:compileDebugKotlin
+
+> Task :manager:configureCMakeDebug[armeabi-v7a]
+C/C++: Builing Debug...
+
+> Task :manager:buildCMakeDebug[armeabi-v7a]
+
+> Task :manager:configureCMakeDebug[x86]
+C/C++: Builing Debug...
+
+> Task :manager:buildCMakeDebug[x86]
+
+> Task :manager:configureCMakeDebug[x86_64]
+C/C++: Builing Debug...
+
+> Task :manager:buildCMakeDebug[x86_64]
+> Task :manager:mergeDebugJniLibFolders
+> Task :provider:mergeDebugJniLibFolders
+> Task :provider:mergeDebugNativeLibs NO-SOURCE
+> Task :provider:copyDebugJniLibsProjectOnly
+
+> Task :rish:configureCMakeDebug[arm64-v8a]
+C/C++: Builing Debug...
+
+> Task :rish:buildCMakeDebug[arm64-v8a]
+
+> Task :rish:configureCMakeDebug[armeabi-v7a]
+C/C++: Builing Debug...
+
+> Task :rish:buildCMakeDebug[armeabi-v7a]
+
+> Task :rish:configureCMakeDebug[x86]
+C/C++: Builing Debug...
+
+> Task :rish:buildCMakeDebug[x86]
+
+> Task :rish:configureCMakeDebug[x86_64]
+C/C++: Builing Debug...
+
+> Task :rish:buildCMakeDebug[x86_64]
+> Task :rish:mergeDebugJniLibFolders
+> Task :rish:mergeDebugNativeLibs
+> Task :rish:copyDebugJniLibsProjectOnly
+> Task :server:mergeDebugJniLibFolders
+> Task :server:mergeDebugNativeLibs NO-SOURCE
+> Task :server:copyDebugJniLibsProjectOnly
+> Task :server-shared:mergeDebugJniLibFolders
+> Task :server-shared:mergeDebugNativeLibs NO-SOURCE
+> Task :server-shared:copyDebugJniLibsProjectOnly
+> Task :shared:mergeDebugJniLibFolders
+> Task :shared:mergeDebugNativeLibs NO-SOURCE
+> Task :shared:copyDebugJniLibsProjectOnly
+> Task :starter:mergeDebugJniLibFolders
+> Task :starter:mergeDebugNativeLibs NO-SOURCE
+> Task :starter:copyDebugJniLibsProjectOnly
+> Task :manager:mergeDebugNativeLibs
+
+> Task :manager:compileDebugKotlin
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ShizukuApplication.kt:33:75 'static field FLAG_REDIRECT_STDERR: Int' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ShizukuManagerProvider.kt:40:37 'fun <T : Parcelable!> getParcelable(p0: String?): T?' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/adb/AdbMdns.kt:100:24 'fun resolveService(p0: NsdServiceInfo!, p1: NsdManager.ResolveListener!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/adb/AdbMdns.kt:128:36 'var host: InetAddress!' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/adb/AdbPairingAccessibilityService.kt:454:9 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/adb/AdbPairingAccessibilityService.kt:542:9 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/adb/AdbPairingService.kt:168:9 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/authorization/RequestPermissionActivity.kt:97:25 'fun <T : Parcelable!> getParcelableExtra(p0: String!): T?' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/files/FileKind.kt:50:42 'val Icons.Outlined.InsertDriveFile: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.InsertDriveFile.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/home/AdbPairDialogFragment.kt:100:18 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/home/AdbPairDialogFragment.kt:101:15 'fun onActivityCreated(p0: Bundle?): Unit' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/home/AdbPairDialogFragment.kt:164:9 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/Activities.kt:301:42 'fun get(p0: String!): Any?' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/Hiding.kt:67:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to field.
+- To opt in to applying to both value parameter and field, add '-Xannotation-default-target=param-property' to your compiler arguments.
+- To keep applying to the value parameter only, use the '@param:' annotation target.
+
+See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/Hiding.kt:1196:17 'val allNetworks: Array<(out) Network!>' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/LabSwitch.kt:59:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to field.
+- To opt in to applying to both value parameter and field, add '-Xannotation-default-target=param-property' to your compiler arguments.
+- To keep applying to the value parameter only, use the '@param:' annotation target.
+
+See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/LabSwitch.kt:351:21 This annotation is currently applied to the value parameter only, but in the future it will also be applied to field.
+- To opt in to applying to both value parameter and field, add '-Xannotation-default-target=param-property' to your compiler arguments.
+- To keep applying to the value parameter only, use the '@param:' annotation target.
+
+See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/PackageTools.kt:87:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to field.
+- To opt in to applying to both value parameter and field, add '-Xannotation-default-target=param-property' to your compiler arguments.
+- To keep applying to the value parameter only, use the '@param:' annotation target.
+
+See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/PackageTools.kt:88:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to field.
+- To opt in to applying to both value parameter and field, add '-Xannotation-default-target=param-property' to your compiler arguments.
+- To keep applying to the value parameter only, use the '@param:' annotation target.
+
+See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/PackageTools.kt:101:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to field.
+- To opt in to applying to both value parameter and field, add '-Xannotation-default-target=param-property' to your compiler arguments.
+- To keep applying to the value parameter only, use the '@param:' annotation target.
+
+See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/PackageTools.kt:102:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to field.
+- To opt in to applying to both value parameter and field, add '-Xannotation-default-target=param-property' to your compiler arguments.
+- To keep applying to the value parameter only, use the '@param:' annotation target.
+
+See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/PackageTools.kt:319:27 'field protectionLevel: Int' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/PackageTools.kt:955:13 Condition is always 'true'.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/RotationOverride.kt:12:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to field.
+- To opt in to applying to both value parameter and field, add '-Xannotation-default-target=param-property' to your compiler arguments.
+- To keep applying to the value parameter only, use the '@param:' annotation target.
+
+See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/RotationOverride.kt:13:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to field.
+- To opt in to applying to both value parameter and field, add '-Xannotation-default-target=param-property' to your compiler arguments.
+- To keep applying to the value parameter only, use the '@param:' annotation target.
+
+See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/WifiPasswords.kt:4:8 'class WifiConfiguration : Any, Parcelable' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/WifiPasswords.kt:152:73 'class WifiConfiguration : Any, Parcelable' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/WifiPasswords.kt:201:45 'class WifiConfiguration : Any, Parcelable' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/WifiPasswords.kt:206:81 'class WifiConfiguration : Any, Parcelable' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/WifiPasswords.kt:221:33 'class WifiConfiguration : Any, Parcelable' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/WifiPasswords.kt:224:27 'field SSID: String!' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/WifiPasswords.kt:240:34 'class WifiConfiguration : Any, Parcelable' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/WifiPasswords.kt:241:26 'field preSharedKey: String!' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/WifiPasswords.kt:244:23 'field wepKeys: Array<(out) String!>!' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/WifiPasswords.kt:256:34 'class WifiConfiguration : Any, Parcelable' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/WifiPasswords.kt:257:30 'field allowedKeyManagement: BitSet' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/WifiPasswords.kt:260:21 'class WifiConfiguration : Any, Parcelable' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/WifiPasswords.kt:260:39 'class KeyMgmt : Any' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/WifiPasswords.kt:260:47 'static field SAE: Int' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/WifiPasswords.kt:261:21 'class WifiConfiguration : Any, Parcelable' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/WifiPasswords.kt:261:39 'class KeyMgmt : Any' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/WifiPasswords.kt:261:47 'static field OWE: Int' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/WifiPasswords.kt:262:21 'class WifiConfiguration : Any, Parcelable' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/WifiPasswords.kt:262:39 'class KeyMgmt : Any' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/WifiPasswords.kt:262:47 'static field WPA_PSK: Int' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/WifiPasswords.kt:263:25 'class WifiConfiguration : Any, Parcelable' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/WifiPasswords.kt:263:43 'class KeyMgmt : Any' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/WifiPasswords.kt:263:51 'static field WPA_EAP: Int' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/WifiPasswords.kt:264:25 'class WifiConfiguration : Any, Parcelable' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/WifiPasswords.kt:264:43 'class KeyMgmt : Any' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/WifiPasswords.kt:264:51 'static field WPA2_PSK: Int' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/manage/WifiPasswords.kt:266:20 'field wepKeys: Array<(out) String!>!' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/service/LockedBootStartService.kt:82:55 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/service/WatchdogService.kt:841:21 Condition is always 'false'.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/starter/StarterActivity.kt:233:20 'fun getExternalMediaDirs(): Array<(out) File!>!' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ui/component/IntentForm.kt:199:46 'fun get(p0: String!): Any?' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ui/screen/AppDetailScreen.kt:95:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to field.
+- To opt in to applying to both value parameter and field, add '-Xannotation-default-target=param-property' to your compiler arguments.
+- To keep applying to the value parameter only, use the '@param:' annotation target.
+
+See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ui/screen/AppDetailScreen.kt:96:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to field.
+- To opt in to applying to both value parameter and field, add '-Xannotation-default-target=param-property' to your compiler arguments.
+- To keep applying to the value parameter only, use the '@param:' annotation target.
+
+See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ui/screen/AppDetailScreen.kt:98:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to field.
+- To opt in to applying to both value parameter and field, add '-Xannotation-default-target=param-property' to your compiler arguments.
+- To keep applying to the value parameter only, use the '@param:' annotation target.
+
+See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ui/screen/AppSorting.kt:161:30 'val Icons.Filled.Sort: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Sort.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ui/screen/AppsScreen.kt:668:43 'val Icons.Filled.Sort: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Sort.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ui/screen/CatalogScreen.kt:548:70 'val Icons.Outlined.OpenInNew: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.OpenInNew.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ui/screen/FilesScreen.kt:392:44 'val Icons.Outlined.Sort: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.Sort.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ui/screen/HomeScreen.kt:1384:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to field.
+- To opt in to applying to both value parameter and field, add '-Xannotation-default-target=param-property' to your compiler arguments.
+- To keep applying to the value parameter only, use the '@param:' annotation target.
+
+See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ui/screen/LabsScreen.kt:324:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to field.
+- To opt in to applying to both value parameter and field, add '-Xannotation-default-target=param-property' to your compiler arguments.
+- To keep applying to the value parameter only, use the '@param:' annotation target.
+
+See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ui/screen/LabsToggleScreen.kt:129:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to field.
+- To opt in to applying to both value parameter and field, add '-Xannotation-default-target=param-property' to your compiler arguments.
+- To keep applying to the value parameter only, use the '@param:' annotation target.
+
+See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ui/screen/LabsToggleScreen.kt:962:64 'val Icons.Outlined.OpenInNew: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.OpenInNew.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ui/screen/ManageScreen.kt:441:43 'val Icons.Filled.Sort: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Sort.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ui/screen/ModuleRepoScreen.kt:198:60 'val Icons.Filled.Sort: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Sort.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ui/screen/ModuleWebUiScreen.kt:103:30 'var allowFileAccessFromFileURLs: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ui/screen/ModulesScreen.kt:381:64 'val Icons.Filled.Sort: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Sort.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ui/screen/PowerScreen.kt:62:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to field.
+- To opt in to applying to both value parameter and field, add '-Xannotation-default-target=param-property' to your compiler arguments.
+- To keep applying to the value parameter only, use the '@param:' annotation target.
+
+See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ui/screen/PowerScreen.kt:63:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to field.
+- To opt in to applying to both value parameter and field, add '-Xannotation-default-target=param-property' to your compiler arguments.
+- To keep applying to the value parameter only, use the '@param:' annotation target.
+
+See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ui/screen/PowerScreen.kt:65:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to field.
+- To opt in to applying to both value parameter and field, add '-Xannotation-default-target=param-property' to your compiler arguments.
+- To keep applying to the value parameter only, use the '@param:' annotation target.
+
+See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ui/screen/SettingsScreen.kt:148:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to field.
+- To opt in to applying to both value parameter and field, add '-Xannotation-default-target=param-property' to your compiler arguments.
+- To keep applying to the value parameter only, use the '@param:' annotation target.
+
+See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ui/screen/SettingsScreen.kt:149:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to field.
+- To opt in to applying to both value parameter and field, add '-Xannotation-default-target=param-property' to your compiler arguments.
+- To keep applying to the value parameter only, use the '@param:' annotation target.
+
+See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ui/screen/SettingsScreen.kt:1234:76 'val Icons.Outlined.MenuBook: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.MenuBook.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ui/screen/ShellScreen.kt:155:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to field.
+- To opt in to applying to both value parameter and field, add '-Xannotation-default-target=param-property' to your compiler arguments.
+- To keep applying to the value parameter only, use the '@param:' annotation target.
+
+See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ui/screen/ShellScreen.kt:197:21 'val LocalClipboardManager: ProvidableCompositionLocal<ClipboardManager>' is deprecated. Use LocalClipboard instead which supports suspend functions.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ui/screen/ShellScreen.kt:923:52 'val Icons.Outlined.LibraryBooks: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.LibraryBooks.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ui/screen/ShellScreen.kt:1009:42 'val Icons.Filled.Send: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Send.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/ui/theme/Theme.kt:160:32 'constructor(color: Color = ..., rippleAlpha: RippleAlpha? = ...): RippleConfiguration' is deprecated. Use other configuration options in RippleThemeConfiguration and RippleConfiguration.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/utils/ApkSigner.kt:41:40 'constructor(name: String!, privateKey: PrivateKey!, certificates: (Mutable)List<X509Certificate!>!): ApkSigner.SignerConfig.Builder' is deprecated. Deprecated in Java.
+w: file:///home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/utils/ApkUtils.kt:268:53 'fun <T : Parcelable!> getParcelableExtra(p0: String!): T?' is deprecated. Deprecated in Java.
+
+> Task :manager:stripDebugDebugSymbols
+> Task :manager:validateSigningDebug
+> Task :manager:writeDebugAppMetadata
+> Task :manager:writeDebugSigningConfigVersions
+
+> Task :manager:compileDebugJavaWithJavac
+Note: /home/user/stellar-next/manager/src/main/java/moe/shizuku/manager/utils/MultiLocaleEntity.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :manager:processDebugJavaRes
+> Task :manager:mergeDebugJavaResource
+> Task :manager:transformDebugClassesWithAsm
+> Task :manager:dexBuilderDebug
+> Task :manager:mergeDebugGlobalSynthetics
+> Task :manager:mergeProjectDexDebug
+> Task :manager:packageDebug
+> Task :manager:createDebugApkListingFileRedirect
+> Task :manager:assembleDebug
+
+[Incubating] Problems report is available at: file:///home/user/stellar-next/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 32m 53s
+288 actionable tasks: 288 executed
+BUILD_EXIT=0
