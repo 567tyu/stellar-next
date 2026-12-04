@@ -147,6 +147,14 @@ val LocalAmoledTheme = staticCompositionLocalOf { false }
  * places that lay themselves out for a thumb - the floating tab bar above all - read this and
  * do something a remote can reach instead. Everything else is the phone layout as it is.
  */
+/**
+ * True while the mask style is the chosen look. The pages keep one layout, but the two looks are
+ * not the same app: the mask one is the one a root manager ships - a title that reads as a page
+ * heading, a bar that always names its tabs, tight corners - and this is what tells them apart
+ * without threading a preference through every screen.
+ */
+val LocalKsuStyle = staticCompositionLocalOf { false }
+
 val LocalTelevision = staticCompositionLocalOf { false }
 
 /**
@@ -307,6 +315,7 @@ fun ShizukuTheme(content: @Composable () -> Unit) {
         LocalWatch provides (alreadyWatch || watch),
         LocalAmoledTheme provides amoled,
         LocalTelevision provides television,
+        LocalKsuStyle provides ksuStyle,
         LocalRippleConfiguration provides
             if (television) TelevisionRipple else LocalRippleConfiguration.current
     ) {

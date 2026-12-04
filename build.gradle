@@ -27,7 +27,7 @@ subprojects { subproject ->
 }
 
 ext {
-    // Self-use build: first release, its own numbering rather than upstream's.
-    versionCode = 2
-    versionName = "2.0-next"
+    // Self-use build, its own numbering rather than upstream's.
+    versionCode = 3
+    versionName = "2.1-next"
 }

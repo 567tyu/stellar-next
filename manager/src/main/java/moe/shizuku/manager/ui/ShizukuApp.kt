@@ -151,6 +151,7 @@ import moe.shizuku.manager.ui.screen.StealthScreen
 import moe.shizuku.manager.ui.screen.TerminalScreen
 import moe.shizuku.manager.ui.screen.WifiPasswordsScreen
 import moe.shizuku.manager.ui.theme.LocalAmoledTheme
+import moe.shizuku.manager.ui.theme.LocalKsuStyle
 import moe.shizuku.manager.ui.theme.LocalTelevision
 import moe.shizuku.manager.ui.theme.LocalWatch
 import moe.shizuku.manager.ui.theme.ShizukuTheme
@@ -907,8 +908,11 @@ private fun MainTabs(
                                     // The name grows out of the current tab, the way their bar does:
                                     // the capsule widens to hold it and the pill behind it follows
                                     // the tab's own measured bounds, so the two grow together.
+                                    // The mask style names every tab, the way a root manager's
+                                    // bar does; the other look keeps the name on the current one
+                                    // only, growing out of its icon.
                                     AnimatedVisibility(
-                                        visible = selected,
+                                        visible = selected || LocalKsuStyle.current,
                                         enter = fadeIn() + expandHorizontally(),
                                         exit = fadeOut() + shrinkHorizontally()
                                     ) {
